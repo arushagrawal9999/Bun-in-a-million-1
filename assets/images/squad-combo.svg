@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#231912"/>
+      <stop offset="100%" stop-color="#121110"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+  <!-- Subtle Grid Dots -->
+  <circle cx="70" cy="70" r="5" fill="#FFC72C" fill-opacity="0.45"/>
+  <circle cx="730" cy="70" r="5" fill="#FFC72C" fill-opacity="0.45"/>
+  <circle cx="70" cy="530" r="5" fill="#FFC72C" fill-opacity="0.45"/>
+  <circle cx="730" cy="530" r="5" fill="#FFC72C" fill-opacity="0.45"/>
+  <!-- Top Category Tag -->
+  <rect x="44" y="38" width="220" height="36" rx="18" fill="#121110" stroke="#FFC72C" stroke-width="2"/>
+  <text x="154" y="61" text-anchor="middle" fill="#FFC72C" font-family="sans-serif" font-weight="800" font-size="13" letter-spacing="2">VALUE COMBO</text>
+  <!-- Central Dish Artwork -->
+  
+        <circle cx="400" cy="280" r="175" fill="#FFC72C" fill-opacity="0.16"/>
+        <!-- Cafe Booth & Neon Sign Motif -->
+        <rect x="230" y="145" width="340" height="155" rx="28" fill="#18171C" stroke="#FFC72C" stroke-width="5"/>
+        <text x="400" y="208" text-anchor="middle" fill="#FFC72C" font-family="Georgia, serif" font-weight="700" font-size="30">BUN IN A MILLION</text>
+        <text x="400" y="242" text-anchor="middle" fill="#E94E1B" font-family="sans-serif" font-weight="800" font-size="14" letter-spacing="3">303 MALL RD • JABALPUR</text>
+        <rect x="290" y="262" width="220" height="22" rx="11" fill="#27AE60"/>
+        <text x="400" y="277" text-anchor="middle" fill="#FCF8F1" font-family="sans-serif" font-weight="800" font-size="11" letter-spacing="1.5">OPEN 11:30 AM – 11:30 PM</text>
+        <!-- Table & Burgers Foreground -->
+        <rect x="200" y="335" width="400" height="24" rx="12" fill="#E94E1B" stroke="#121110" stroke-width="4"/>
+        <circle cx="320" cy="316" r="28" fill="#FFC72C" stroke="#121110" stroke-width="4"/>
+        <circle cx="400" cy="312" r="32" fill="#E68A2E" stroke="#121110" stroke-width="4"/>
+        <circle cx="480" cy="316" r="28" fill="#FFC72C" stroke="#121110" stroke-width="4"/>
+        
+  <!-- Bottom Dish Label Banner -->
+  <rect x="64" y="468" width="672" height="92" rx="24" fill="#121110" stroke="#FFC72C" stroke-width="2.5"/>
+  <text x="400" y="508" text-anchor="middle" fill="#FCF8F1" font-family="Georgia, serif" font-weight="700" font-size="26">Civil Lines Squad Feast (For 2)</text>
+  <text x="400" y="538" text-anchor="middle" fill="#FFC72C" font-family="sans-serif" font-weight="700" font-size="14" letter-spacing="1.4">2 Signature Burgers • Peri-Peri Fries • Drinks</text>
+</svg>

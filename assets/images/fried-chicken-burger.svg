@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#211912"/>
+      <stop offset="100%" stop-color="#121110"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+  <!-- Subtle Grid Dots -->
+  <circle cx="70" cy="70" r="5" fill="#FFC72C" fill-opacity="0.45"/>
+  <circle cx="730" cy="70" r="5" fill="#FFC72C" fill-opacity="0.45"/>
+  <circle cx="70" cy="530" r="5" fill="#FFC72C" fill-opacity="0.45"/>
+  <circle cx="730" cy="530" r="5" fill="#FFC72C" fill-opacity="0.45"/>
+  <!-- Top Category Tag -->
+  <rect x="44" y="38" width="220" height="36" rx="18" fill="#121110" stroke="#FFC72C" stroke-width="2"/>
+  <text x="154" y="61" text-anchor="middle" fill="#FFC72C" font-family="sans-serif" font-weight="800" font-size="13" letter-spacing="2">CLASSIC CRUNCH</text>
+  <!-- Central Dish Artwork -->
+  
+        <!-- Glow Halo -->
+        <circle cx="400" cy="285" r="165" fill="#FFC72C" fill-opacity="0.18"/>
+        <circle cx="400" cy="285" r="128" fill="#FFC72C" fill-opacity="0.14"/>
+        <!-- Brioche Crown -->
+        <path d="M265 255C265 182 325 145 400 145C475 145 535 182 535 255H265Z" fill="#E68A2E" stroke="#121110" stroke-width="5"/>
+        <path d="M295 215C315 180 355 162 400 162" stroke="#FFC72C" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+        <!-- Sesame Seeds -->
+        <ellipse cx="345" cy="195" rx="7" ry="4" transform="rotate(-18 345 195)" fill="#FCF8F1"/>
+        <ellipse cx="400" cy="182" rx="7" ry="4" fill="#FCF8F1"/>
+        <ellipse cx="455" cy="195" rx="7" ry="4" transform="rotate(18 455 195)" fill="#FCF8F1"/>
+        <ellipse cx="372" cy="218" rx="6" ry="3.5" transform="rotate(10 372 218)" fill="#FCF8F1"/>
+        <ellipse cx="430" cy="218" rx="6" ry="3.5" transform="rotate(-12 430 218)" fill="#FCF8F1"/>
+        <!-- Crisp Lettuce Ruffles -->
+        <path d="M248 272C268 256 288 286 308 270C328 256 348 286 368 270C388 256 408 286 428 270C448 256 468 286 488 270C508 256 528 286 552 272" stroke="#27AE60" stroke-width="16" stroke-linecap="round"/>
+        <!-- Tomato & Sauce Layer -->
+        <rect x="266" y="286" width="268" height="16" rx="8" fill="#E94E1B" stroke="#121110" stroke-width="3.5"/>
+        <!-- Melted Cheddar Cheese Drip -->
+        <path d="M262 304H538L515 336L485 314L448 344L405 312L360 342L318 314L285 334L262 304Z" fill="#FFC72C" stroke="#121110" stroke-width="4" stroke-linejoin="round"/>
+        <!-- Thick Crispy Patty -->
+        <rect x="258" y="328" width="284" height="36" rx="18" fill="#4A2511" stroke="#121110" stroke-width="5"/>
+        <!-- Bottom Toasted Bun -->
+        <path d="M270 372H530C530 404 495 422 400 422C305 422 270 404 270 372Z" fill="#E68A2E" stroke="#121110" stroke-width="5"/>
+        
+  <!-- Bottom Dish Label Banner -->
+  <rect x="64" y="468" width="672" height="92" rx="24" fill="#121110" stroke="#FFC72C" stroke-width="2.5"/>
+  <text x="400" y="508" text-anchor="middle" fill="#FCF8F1" font-family="Georgia, serif" font-weight="700" font-size="26">Classic Fried Chicken Burger</text>
+  <text x="400" y="538" text-anchor="middle" fill="#FFC72C" font-family="sans-serif" font-weight="700" font-size="14" letter-spacing="1.4">Buttermilk Crispy Chicken • Garlic Aioli</text>
+</svg>
